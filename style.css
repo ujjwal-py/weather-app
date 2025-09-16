@@ -4,14 +4,14 @@ body {
     flex-direction: column;
     align-items: center;
     text-align: center;
-    background-image: url("images/wallhaven-o5k7kl.jpg");
+    background-image: url("images/680939.jpg");
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
     font-family: "Arimo";
 }
 #section1 {
-    background-color: hsla(107, 96%, 80%, 0.7);
+    background-color: hsla(0, 0%, 70%, 0.7);
     width: 40vw;
     padding: 20px;
     font-size: 2rem;
@@ -23,23 +23,23 @@ input {
     text-decoration: none;
     width: 60%;
     padding: 10px;
-    background-color: hsl(182, 25%, 70%);
+    background-color: hsl(0, 0%, 40%);
     font-size: 1.5rem;
-    color: black;
+    color: rgb(255, 255, 255);
     text-align: center;
 }
 
 button {
     border: none;
-    background-color: hsl(196, 100%, 65%);
+    background-color: hsl(0, 0%, 85%);
     padding: 7px;
     font-size: 1.5rem;
 }
 
 button:hover {
-    background-color: hsl(196, 100%, 75%);  
+    background-color: hsl(0, 0%, 95%);  
 }
 button:active {
-    background-color: hsl(196, 100%, 85%);
+    background-color: hsl(0, 0%, 100%);
 
 }
